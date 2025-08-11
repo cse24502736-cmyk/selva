@@ -7,4 +7,5 @@ print("Hello! What's your name?")
 name = input("Enter your name: ")
 
 # Say hello to the user
-print("Nice to meet you, " + name + "!")
+print("Nice to meet you, " + age + "!")
+
